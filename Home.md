@@ -4,3 +4,6 @@
 
 ![Logo Assinatura Eletronica](https://user-images.githubusercontent.com/55004515/179231703-0caa651c-4ce3-4503-b72f-50b4724ae9e4.png)
 
+
+![Logo Assinatura Eletronica ABAC](https://user-images.githubusercontent.com/55004515/180035191-fd256a94-c371-474a-be17-d033be90a47e.png)
+
