@@ -13,3 +13,4 @@
 
 ![Logo Assinatura Eletronica 10 ABAC](https://user-images.githubusercontent.com/55004515/180043226-5784479b-841f-47e7-a795-789be930bf8b.png)
 
+![Logo Assinatura Eletronica - Leticia](https://user-images.githubusercontent.com/55004515/207115180-c548ed1e-c7f7-4b92-8a95-9f6ebf646a6b.png)
