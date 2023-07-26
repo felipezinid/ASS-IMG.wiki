@@ -15,3 +15,6 @@
 
 
 ![Logo Assinatura Eletronica - Leticia 2](https://user-images.githubusercontent.com/55004515/207116890-f40295ec-a7f8-4e69-b773-8de447dd8b79.png)
+
+
+![Assinatura-karol](https://github.com/felipezinid/ASS-IMG/assets/55004515/e7f3a9d1-1261-4d6c-95a2-c530efb5ba0a)
