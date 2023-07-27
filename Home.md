@@ -18,3 +18,7 @@
 
 
 ![Assinatura-karol](https://github.com/felipezinid/ASS-IMG/assets/55004515/e7f3a9d1-1261-4d6c-95a2-c530efb5ba0a)
+
+![Assinaura - CP10 - ABAC - FBB310-01](https://github.com/felipezinid/ASS-IMG/assets/55004515/59790258-54fe-4feb-ab72-ac846da3a766)
+
+
