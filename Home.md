@@ -21,4 +21,9 @@
 
 ![Assinaura - CP10 - ABAC - FBB310-01](https://github.com/felipezinid/ASS-IMG/assets/55004515/59790258-54fe-4feb-ab72-ac846da3a766)
 
+![Assinaura - FBB310](https://github.com/felipezinid/ASS-IMG/assets/55004515/437df502-a4cb-44b7-b277-beb0905e62e2)
+
+![Assinaura - CPA10 - CPA20 - FBB310-01](https://github.com/felipezinid/ASS-IMG/assets/55004515/8f96ab8f-3e25-46e9-ac05-00a044c99686)
+
+![Assinatura - CP10 -CAP20 - ABAC - FBB310-](https://github.com/felipezinid/ASS-IMG/assets/55004515/af3d8cf1-86ec-4a60-8a69-b0bf5c2190f8)
 
