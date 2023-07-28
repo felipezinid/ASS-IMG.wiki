@@ -27,4 +27,6 @@
 
 ![Assinatura - CP10 -CAP20 - ABAC - FBB310-](https://github.com/felipezinid/ASS-IMG/assets/55004515/af3d8cf1-86ec-4a60-8a69-b0bf5c2190f8)
 
-![Assinatura - CP10 -CAP20 - ABAC - FBB310--01](https://github.com/felipezinid/ASS-IMG/assets/55004515/7b5da6e5-0420-4a99-b7cb-3eae79ad2a7c)
+
+![Assinatura - CP10 -CAP20 - ABAC - FBB420--01](https://github.com/felipezinid/ASS-IMG/assets/55004515/ace51c4a-ef4e-4a21-adc1-5079e814aa51)
+
