@@ -38,6 +38,5 @@
 ![Logo Assinatura Eletronica Colorida](https://github.com/user-attachments/assets/6dbb318c-4929-49cb-bdfd-e32c97388a36)
 
 
-![Logo Assinatura Eletronica Colorida- 3](https://github.com/user-attachments/assets/6fc0c600-c210-47be-89c3-585c41eb85c0)
-![Logo Assinatura Eletronica Colorida](https://github.com/user-attachments/assets/e97b003c-759d-471b-82bf-dc3569b046fa)
-![Logo Assinatura Eletronica Colorida](https://github.com/user-attachments/assets/e9b92265-78ab-4452-a98b-70f20292705b)
+![Logo-Assinatura-Eletronica-Colorida99](https://github.com/user-attachments/assets/70081b8c-ab14-40a4-909b-2a9f20b18b4b)
+
