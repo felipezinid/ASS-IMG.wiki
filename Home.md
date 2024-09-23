@@ -30,7 +30,8 @@
 
 ![Assinatura - CP10 -CAP20 - ABAC - FBB420--01](https://github.com/felipezinid/ASS-IMG/assets/55004515/ace51c4a-ef4e-4a21-adc1-5079e814aa51)
 
-![Logo Assinatura Eletronica Colorida - Jessica](https://github.com/user-attachments/assets/c95a2738-d33b-4bcf-a161-db723b1867f5)
 
+
+![Logo Assinatura Eletronica Colorida 2 ](https://github.com/user-attachments/assets/28f0e04c-926c-49e7-90e8-74e381ad9502)
 
 
