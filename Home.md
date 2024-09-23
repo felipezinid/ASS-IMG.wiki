@@ -39,3 +39,4 @@
 
 
 ![Logo Assinatura Eletronica Colorida- 3](https://github.com/user-attachments/assets/6fc0c600-c210-47be-89c3-585c41eb85c0)
+![Logo Assinatura Eletronica Colorida](https://github.com/user-attachments/assets/e97b003c-759d-471b-82bf-dc3569b046fa)
