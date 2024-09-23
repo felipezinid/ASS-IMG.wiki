@@ -32,5 +32,5 @@
 
 
 
-![Logo Assinatura Eletronica Colorida](https://github.com/user-attachments/assets/fcc45c8c-6d3b-4c2a-bd56-2d35db4e4a68)
+![Logo Assinatura Eletronica Colorida - Jessica 2](https://github.com/user-attachments/assets/4c469f98-7586-4cc7-9626-05cb55435840)
 
