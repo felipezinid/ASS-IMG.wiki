@@ -42,4 +42,5 @@
 
 ![Sem-título-1](https://github.com/user-attachments/assets/5125ad33-de4a-42c8-ab8b-f881149176a3)
 
+![Logo-Assinatura-Eletronica-Colorida](https://github.com/user-attachments/assets/460a857b-5c7f-4317-8006-848a738f113e)
 
