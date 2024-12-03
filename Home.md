@@ -44,3 +44,6 @@
 
 ![Logo-Assinatura-Eletronica-Colorida](https://github.com/user-attachments/assets/460a857b-5c7f-4317-8006-848a738f113e)
 
+![Logo-Assinatura-Eletronica-Colorida-Jess](https://github.com/user-attachments/assets/53008ead-7c3f-49bc-b407-fe00fb70e5cf)
+
+
