@@ -46,4 +46,6 @@
 
 ![Logo-Assinatura-Eletronica-Colorida-Jess](https://github.com/user-attachments/assets/53008ead-7c3f-49bc-b407-fe00fb70e5cf)
 
+![Assinatura-Kiu](https://github.com/user-attachments/assets/d556e60f-4301-4811-b312-fdd20232f9b2)
+
 
